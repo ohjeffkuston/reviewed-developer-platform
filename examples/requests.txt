@@ -1,0 +1,3 @@
+Scaffold a Python HTTP service named billing-api in development.
+Preview a Python web API named catalog-api for staging.
+Build a Node web service named other-api for dev. # refused
